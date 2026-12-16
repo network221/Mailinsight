@@ -18,20 +18,20 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/network221/Mailinsight.git
-cd Mailinsight
+    git clone https://github.com/network221/Mailinsight.git
+    cd Mailinsight
 
 macOS and Linux
 
-python3 -m http.server 8000
+    python3 -m http.server 8000
 
 Windows
 
-py -m http.server 8000
+    py -m http.server 8000
 
 Open your browser and visit:
 
-http://localhost:8000
+    http://localhost:8000
 
 Technologies Used
 
